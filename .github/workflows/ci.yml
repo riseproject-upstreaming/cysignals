@@ -21,13 +21,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: ['macos-15-intel', 'macos-latest', 'darwin-27', 'ubuntu-latest', 'windows-latest', 'ubuntu-24.04-arm', 'ubuntu-24.04-riscv']
+        os: ['macos-15-intel', 'macos-latest', 'ubuntu-latest', 'windows-latest', 'ubuntu-24.04-arm', 'ubuntu-24.04-riscv']
         python-version: ['3.13', '3.14', '3.14t', '3.15']
-        include:
-          - os: darwin-27
-            runs_on:
-              group: sage-darwin27
-              labels: darwin-27
     steps:
     - name: Set up the repository
       uses: actions/checkout@v7
